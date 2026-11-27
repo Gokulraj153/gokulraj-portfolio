@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" fill="none">
+  <!-- Clean minimalist background accent -->
+  <rect width="240" height="140" rx="12" fill="#F8FAFC"/>
+  <circle cx="120" cy="70" r="50" fill="#EFF6FF"/>
+  <!-- Database Stack Cylinders -->
+  <g transform="translate(68, 44)">
+    <!-- Top cylinder -->
+    <ellipse cx="25" cy="10" rx="20" ry="7" fill="#60A5FA"/>
+    <path d="M5 10 v10 c0 3.8 9 7 20 7 s20 -3.2 20 -7 v-10 Z" fill="#2563EB"/>
+    <!-- Middle cylinder -->
+    <path d="M5 23 v10 c0 3.8 9 7 20 7 s20 -3.2 20 -7 v-10 Z" fill="#1D4ED8"/>
+    <!-- Bottom cylinder -->
+    <path d="M5 36 v10 c0 3.8 9 7 20 7 s20 -3.2 20 -7 v-10 Z" fill="#1E3A8A"/>
+  </g>
+  <!-- Book Spine / Library Stack -->
+  <g transform="translate(125, 45)">
+    <!-- Book 1 (Vertical) -->
+    <rect x="0" y="8" width="10" height="42" rx="2" fill="#172033"/>
+    <line x1="0" y1="14" x2="10" y2="14" stroke="#475569" stroke-width="1.5"/>
+    <line x1="0" y1="44" x2="10" y2="44" stroke="#475569" stroke-width="1.5"/>
+    <!-- Book 2 (Vertical Blue) -->
+    <rect x="13" y="3" width="12" height="47" rx="2" fill="#2563EB"/>
+    <line x1="13" y1="10" x2="25" y2="10" stroke="#93C5FD" stroke-width="1.5"/>
+    <line x1="13" y1="44" x2="25" y2="44" stroke="#93C5FD" stroke-width="1.5"/>
+    <!-- Book 3 (Leaning) -->
+    <g transform="rotate(12 28 50)">
+      <rect x="28" y="10" width="10" height="40" rx="2" fill="#64748B"/>
+    </g>
+  </g>
+</svg>
